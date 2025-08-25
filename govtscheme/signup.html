@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+ <link rel="stylesheet" href="style.css">
+
+  <style>
+    .container1 {
+    display: flex;
+    width: 80%; /* Adjust as needed */
+    max-width: 1200px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    height: 800px;
+    margin-left: 10%;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    }
+.left-column {
+    flex: 1; /* Takes equal space as the right column initially */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eee; /* Placeholder background */
+}
+
+.left-column img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+}
+
+.separator {
+    width: 1px; /* Width of the separator line */
+    background-color: #ccc; /* Color of the separator line */
+    margin: 0 20px; /* Space around the separator */
+}
+
+.right-column {
+    flex: 1; /* Takes equal space as the left column initially */
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-form-container {
+    width: 100%;
+    max-width: 400px; /* Adjust form width */
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.signup-form-container p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.signup-form-container p a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+    width: calc(100% - 20px); /* Adjust for padding */
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-right: 10px; /* For first name/last name in one row */
+}
+
+.form-group:nth-child(2) input, /* Target email field */
+.form-group:nth-child(3) input /* Target password field */ {
+    width: 100%;
+    margin-right: 0;
+}
+
+
+
+
+
+.password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.sign-in-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.or-divider {
+    text-align: center;
+    margin: 20px 0;
+    color: #888;
+    position: relative;
+}
+
+.or-divider::before,
+.or-divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background-color: #ddd;
+}
+
+.or-divider::before {
+    left: 0;
+}
+
+.or-divider::after {
+    right: 0;
+}
+
+.social-btn {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.social-btn.facebook {
+    color: #3b5998;
+}
+.social-btn.google {
+    color: #ea4335;
+}
+.social-btn.apple {
+    color: #000;
+}
+
+/* Basic responsiveness */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .separator {
+        width: 100%;
+        height: 1px;
+        margin: 20px 0;
+    }
+
+    .left-column, .right-column {
+        flex: none; /* Reset flex for stacking */
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+.badge {
+    position: absolute; /* Position the badge freely within its relative parent */
+     /* Adjust vertical position */
+    right:190px; /* Adjust horizontal position */
+    background-color: red; /* Color of the badge background */
+    color: white; /* Color of the badge text */
+    font-size: 12px; /* Font size of the badge number */
+    padding: 2px 6px; /* Padding inside the badge */
+    border-radius: 50%; /* Makes the badge circular */
+    line-height: 1; /* Ensures text is vertically centered */
+    min-width: 10px; /* Ensures minimum width for single-digit badges */
+    text-align: center; /* Centers the number */
+    margin-bottom: 10px;
+}
+  </style>
+</head>
+<body>
+    <header class="top-bar">
+        <div class="container">
+            <nav class="top-nav">
+                <ul>
+                    <li style="margin-right:40%;"><i class="fas fa-phone-alt"></i> 1800-123-4567  <i class="fas fa-envelope"></i> help@govschemes.gov</li>
+                    <li><a href="#">English <i class="icon-arrow-down"></i></a></li>
+                    <li><a href="#"><i class="icon-accessibility"></i> Accessibility</a></li>
+                    <li><a href="#"><i class="icon-contact"></i> Contact Us</a></li>
+                
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-header">
+        <div class="container">
+            <div class="logo-section">
+                <i class="icon-gov-schemes"></i>
+                <div class="portal-info">
+                    <span class="portal-name">Gov Schemes Portal</span>
+                    <span class="ministry">Ministry of Citizen Welfare</span>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="scheme.html">Schemes</a></li>
+                    <li><a href="register.html">Register Application</a></li>
+                </ul>
+            </nav>
+            <div class="utility-icons">
+                <i class="icon-search"></i>
+                <i class="icon-bell"></i>
+                <span class="badge">3</span>
+               <a href="#" style="margin-left: 20px;">📆</a>
+              
+            </div>
+        </div>
+    </div>
+    <div class="container1">
+        <div class="left-column">
+            <img src="images/court.png" alt="Description of Image">
+        </div>
+        <div class="separator"></div>
+        <div class="right-column">
+            <div class="signup-form-container">
+                <h2>Signup</h2>
+                <p>Already have an account? <a href="#">Log in</a></p>
+                <form>
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" placeholder="First name"id="firstName"></div>
+                         <div class="form-group">    
+                        <label for="lastName">Last name</label>
+                        <input type="text" placeholder="Last name" id="lastName">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" placeholder="Your password">
+                        <span class="password-toggle">👁️</span>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms">
+                        <label for="terms">I agreed to the terms & conditions</label>
+                    </div>
+                    <button type="submit" class="sign-in-btn"><a href="login.html" style="text-decoration: none;color: white;">Sign In</a></button>
+                    <div class="or-divider">OR</div>
+                    <button type="button" class="social-btn facebook"><i class="fab fa-facebook-f"></i> Continue with Facebook</button>
+                    <button type="button" class="social-btn google"> <i class="fab fa-google"></i>Continue with Google</button>
+                    <button type="button" class="social-btn apple"><i class="fab fa-apple"></i>Continue with Apple</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col about-us">
+                <a href="index.html" style="text-decoration: none;">
+                <div class="footer-logo">
+                    <i class="fas fa-building"></i>
+                    <h3>Gov Schemes Portal</h3>
+                </div>
+                <p style="color: white;">Your one-stop platform for government welfare schemes and subsidies.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+</a>
+                <a href="index.html" style="text-decoration: none;">
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">All Schemes</a></li>
+                    <li><a href="#">Eligibility Checker</a></li>
+                    <li><a href="#">Application Status</a></li>
+                    <li><a href="#">News & Updates</a></li>
+                </ul>
+            </div>
+                </a>
+                <a href="index.html" style="text-decoration: none;">
+
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Help & FAQs</a></li>
+                    <li><a href="#">Document Guidelines</a></li>
+                    <li><a href="#">Application Process</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+                </a>
+                <a href="contact.html" style="text-decoration: none;">
+
+            <div class="footer-col contact-info">
+                <h4>Contact Us</h4>
+                <p style="color: white;"><i class="fas fa-map-marker-alt"></i> 123 Government Avenue, Capital City</p>
+                <p style="color: white;"><i class="fas fa-phone-alt"></i> 1800-123-4567</p>
+                <p style="color: white;"><i class="fas fa-envelope"></i> help@govschemes.gov</p>
+                <p style="color: white;"><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</p>
+            </div>
+        </div>
+</a>
+        <div class="footer-bottom">
+            <p style="color: white;">&copy; 2025 Government Schemes Portal. All rights reserved.</p>
+            <p style="color: white;">This is an official government website. All information provided is subject to verification.</p>
+            <div class="legal-links">
+                <a href="#">Accessibility</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

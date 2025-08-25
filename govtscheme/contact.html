@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+      <link rel="stylesheet" href="style.css">
+    <!-- Optional: For icons, you might use Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap'); /* Example font */
+
+
+
+.contact-page-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+ 
+    max-width: 1200px;
+    width: 100%;
+}
+
+.contact-page-container h1 {
+    color: #3f51b5; /* Example blue color */
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    font-weight: 700;
+}
+
+.contact-content-wrapper {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+margin-left: 10%;
+font-size: large;
+}
+
+.contact-info-section,
+.contact-form-section {
+    flex: 1;
+    min-width: 300px; /* Ensures sections don't get too narrow */
+}
+
+.contact-info-section {
+    padding-right: 20px;
+   
+}
+
+.contact-image img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.contact-details h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    margin-left: 10px;
+    
+}
+.contact-details{
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #555;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.info-item i {
+    margin-right: 10px;
+    color: #3f51b5;
+    font-size: 1.1em;
+}
+
+.live-chat {
+    margin-top: 20px;
+    padding: 10px;
+   
+    border-radius: 4px;
+  
+}
+
+/* Form Styling */
+.contact-form-section {
+    padding-left: 20px;
+}
+
+.contact-form-section .form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-size: large;
+}
+
+.contact-form-section .form-row input {
+    flex: 1;
+}
+
+.contact-form-section input[type="text"],
+.contact-form-section input[type="email"],
+.contact-form-section input[type="tel"],
+.contact-form-section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.contact-form-section textarea {
+    resize: vertical; /* Allow vertical resizing only */
+    margin-bottom: 15px;
+}
+
+.contact-form-section label {
+    display: block;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: 700;
+}
+
+.subject-options {
+    margin-bottom: 20px;
+}
+
+.subject-options input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.subject-options label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: 400; /* Override previous label styling */
+}
+
+.contact-form-section button {
+    background-color: #3f51b5;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form-section button:hover {
+    background-color: #303f9f;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .contact-content-wrapper {
+        flex-direction: column;
+    }
+
+    .contact-info-section {
+        border-right: none;
+        border-bottom: 1px solid #eee; /* Add bottom border for separation */
+        padding-right: 0;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+
+    .contact-form-section {
+        padding-left: 0;
+    }
+
+    .contact-form-section .form-row {
+        flex-direction: column;
+        gap: 0; /* Remove gap when stacking */
+    }
+
+    .contact-form-section .form-row input {
+        margin-bottom: 15px; /* Add space between stacked inputs */
+    }
+}
+
+</style>
+</head>
+<body>
+      <header class="top-bar">
+        <div class="container">
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="#">English <i class="icon-arrow-down"></i></a></li>
+                    <li><a href="#"><i class="icon-accessibility"></i> Accessibility</a></li>
+                    <li><a href="contact.html"><i class="icon-contact"></i> Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-header">
+        <div class="container">
+            <div class="logo-section">
+                <i class="icon-gov-schemes"></i>
+                <div class="portal-info">
+                    <span class="portal-name">Gov Schemes Portal</span>
+                    <span class="ministry">Ministry of Citizen Welfare</span>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="scheme.html">Schemes</a></li>
+                    <li><a href="register.html">Register Application</a></li>
+                </ul>
+            </nav>
+            <div class="utility-icons">
+                <i class="icon-search"></i>
+                <i class="icon-bell"></i>
+                <span class="badge">3</span>
+               <a href="#" style="margin-left: 20px;">📆</a>
+                <img src="images/profile.png" style="margin-left: 35px;">
+            </div>
+        </div>
+    </div>
+    <div class="contact-page-container">
+        <h1>Contact us</h1>
+        <div class="contact-content-wrapper">
+            <div class="contact-info-section">
+                <div class="contact-image">
+                    <img src="images/Copy of Frame 52769.png" alt="Customer Service Representative">
+                    <!-- Replace with your actual image path -->
+                </div>
+                <div class="contact-details">
+                    <h3>Contact Information</h3>
+                     <span style="margin-left: 10px;">Say something to start a live chat!</span>
+                  
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>1800 123 4567</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>help@govschemes.gov</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Government Avenue, Capital City</span>
+                    </div>
+                  
+                </div>
+            </div>
+
+            <div class="contact-form-section">
+                <form action="#" method="POST">
+                    <div class="form-row">
+                        <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                        <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                        <input type="tel" id="number" name="number" placeholder="Number">
+                    </div>
+
+                    <label for="subject">Select Subject?</label>
+                    <div class="subject-options">
+                        <input type="checkbox" id="generalInquiry" name="subject" value="General Inquiry" checked>
+                        <label for="generalInquiry">General Inquiry</label>
+
+                        <input type="checkbox" id="callRequest" name="subject" value="Call Request">
+                        <label for="callRequest">Call Request</label>
+
+                        <input type="checkbox" id="complaint" name="subject" value="Complaint">
+                        <label for="complaint">Complaint</label>
+                    </div>
+
+                    <textarea id="message" name="message" placeholder="Message" rows="6"></textarea>
+
+
+                    <button type="submit"> <a href="index.html" style="text-decoration: none;color: white;">Submit</a></button>
+                </form>
+            </div>
+        </div>
+    </div>
+      <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col about-us">
+                <a href="index.html" style="text-decoration: none;">
+                <div class="footer-logo">
+                    <i class="fas fa-building"></i>
+                    <h3>Gov Schemes Portal</h3>
+                </div>
+                <p style="color: white;">Your one-stop platform for government welfare schemes and subsidies.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </a>
+        <a href="index.html" style="text-decoration: none;">
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">All Schemes</a></li>
+                    <li><a href="#">Eligibility Checker</a></li>
+                    <li><a href="#">Application Status</a></li>
+                    <li><a href="#">News & Updates</a></li>
+                </ul>
+            </div>
+</a>
+        <a href="index.html" style="text-decoration: none;">
+
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Help & FAQs</a></li>
+                    <li><a href="#">Document Guidelines</a></li>
+                    <li><a href="#">Application Process</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+</a>
+            <div class="footer-col contact-info">
+                <h4>Contact Us</h4>
+                <p style="color: white;"><i class="fas fa-map-marker-alt"></i> 123 Government Avenue, Capital City</p>
+                <p style="color: white;"><i class="fas fa-phone-alt"></i> 1800-123-4567</p>
+                <p style="color: white;"><i class="fas fa-envelope"></i> help@govschemes.gov</p>
+                <p style="color: white;"><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p style="color: white;">&copy; 2025 Government Schemes Portal. All rights reserved.</p>
+            <p style="color: white;">This is an official government website. All information provided is subject to verification.</p>
+            <div class="legal-links">
+                <a href="#">Accessibility</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

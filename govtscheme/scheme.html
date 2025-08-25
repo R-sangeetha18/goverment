@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gov Schemes Portal</title>
+    <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    .pagination-container {
+  display: flex;
+  background-color: #f0f0f5; /* Light background for the main box */
+  border-radius: 35px; /* Rounded corners for the main container */
+  padding: 5px;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+  font-size: 18px;
+  color: #333;
+  width: 300px;
+  margin-left: 40%;
+  margin-bottom: 20px;
+}
+
+.pagination-item {
+  padding: 8px 15px;
+  margin: 0 2px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pagination-item.active {
+  background-color: #add8e6; /* Light blue for active item */
+  border-radius: 40px; /* More rounded for active item */
+  color: #fff; /* White text for active item */
+  font-weight: bold;
+}
+
+.pagination-item.ellipsis {
+  cursor: default;
+  color: #666; /* Slightly darker color for ellipsis */
+}
+
+/* Optional: Hover effect */
+.pagination-item:not(.active):not(.ellipsis):hover {
+  background-color: #e0e0e0;
+  border-radius: 20px;
+}
+</style>
+</head>
+<body>
+    <header class="top-bar">
+        <div class="container">
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="#">English <i class="icon-arrow-down"></i></a></li>
+                    <li><a href="#"><i class="icon-accessibility"></i> Accessibility</a></li>
+                    <li><a href="contact.html"><i class="icon-contact"></i> Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-header">
+        <div class="container">
+            <div class="logo-section">
+                <i class="icon-gov-schemes"></i>
+                <div class="portal-info">
+                    <span class="portal-name">Gov Schemes Portal</span>
+                    <span class="ministry">Ministry of Citizen Welfare</span>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="#"class="active">Schemes</a></li>
+                    <li><a href="register.html">Register Application</a></li>
+                </ul>
+            </nav>
+            <div class="utility-icons">
+                <i class="icon-search"></i>
+                <i class="icon-bell"></i>
+                <span class="badge">3</span>
+               <a href="#" style="margin-left: 20px;">📆</a>
+                <img src="images/profile.png" style="margin-left: 35px;">
+            </div>
+        </div>
+    </div>
+  <div class="header-section" style="margin-top: 0;">
+        <div class="search-container">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" placeholder="Search for schemes, subsidies, or programs..." style="border: none;">
+        </div>
+        <div class="category-dropdown">
+            <select>
+                <option>Category</option>
+                <option>Option 1</option>
+                <option>Option 2</option>
+            </select>
+        </div>
+        <button class="search-button">Search</button>
+    </div>
+<div class="containers">
+         <div class="schemes-grid">
+           
+            <div class="scheme-card">
+                 <a href="scholarship.html" style="text-decoration: none;">
+                <div class="card-image-container education">
+                    <!-- Image for Education scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-8.png" alt="Education Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Education</span> <span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">National Education Scholarship Program</h3>
+                    <p class="scheme-description">Financial support for students from economically disadvantaged backgrounds to pursue higher educatio...</p>
+                    <p class="eligibility">Eligibility: Students from families with annual income below ₹3,00,000</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+</a>
+            <div class="scheme-card">
+                <div class="card-image-container housing">
+                    <!-- Image for Housing scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-6.png" alt="Housing Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Housing</span> <span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">Affordable Housing Initiative</h3>
+                    <p class="scheme-description">Subsidized housing for low and middle-income families to promote affordable and quality living condi...</p>
+                    <p class="eligibility">Eligibility: Families from families with annual income below ₹5,00,000</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+
+            <div class="scheme-card">
+                <div class="card-image-container health">
+                    <!-- Image for Health Care scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-7.png" alt="Health Care Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Health </span><span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">Universal Health Coverage Scheme</h3>
+                    <p class="scheme-description">Comprehensive health insurance plan providing coverage for essential medical treatments and preventi...</p>
+                    <p class="eligibility">Eligibility: All citizens</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="containers">
+         <div class="schemes-grid">
+            <div class="scheme-card">
+                <div class="card-image-container education">
+                    <!-- Image for Education scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-12.png" alt="Education Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Employment</span> <span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">Rural Employment Guarantee Program</h3>
+                    <p class="scheme-description">Ensures livelihood security by providing at least 100 days of wages employment in rural areas.</p>
+                    <p class="eligibility">Eligibility: Adult members of rural households willin...</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+
+            <div class="scheme-card">
+                <div class="card-image-container housing">
+                    <!-- Image for Housing scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-13.png" alt="Housing Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Agriculture</span> <span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">Sustainable Agriculture Development Fund</h3>
+                    <p class="scheme-description">Financial assitance to farmers for adopting sustainable agricultural practices and technologies.</p>
+                    <p class="eligibility">Eligibility: Small and marginal farmers with land hol...</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+
+            <div class="scheme-card">
+                <div class="card-image-container health">
+                    <!-- Image for Health Care scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-14.png" alt="Health Care Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Energy </span><span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">Solar Energy Adoption Program</h3>
+                    <p class="scheme-description">Financial support for students from economically disadvantaged backgrounds to pursse higher educatio...</p>
+                    <p class="eligibility">Eligibility: Residential and commercial property owner...</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+            <div class="scheme-card">
+                <div class="card-image-container education">
+                    <!-- Image for Education scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-17.png" alt="Education Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Education</span> <span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">National Education Scholarship Program</h3>
+                    <p class="scheme-description">Financial support for students from economically disadvantaged backgrounds to pursue higher educatio...</p>
+                    <p class="eligibility">Eligibility: Students from families with annual income below ₹3,00,000</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+                <div class="scheme-card">
+                <div class="card-image-container education">
+                    <!-- Image for Education scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-16.png" alt="Education Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Business</span> <span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">National Education Scholarship Program</h3>
+                    <p class="scheme-description">Financial support for Business from Financially disadvantaged backgrounds to pursue Development Store...</p>
+                    <p class="eligibility">Eligibility: All citizens</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+                <div class="scheme-card">
+                <div class="card-image-container education">
+                    <!-- Image for Education scheme -->
+                    <img src="images/Copy of National Education Scholarship Program-15.png" alt="Education Scheme">
+                </div>
+                <div class="card-content">
+                    <p class="status"><span class="active-title" style="background-color: skyblue;border-radius: 15px;">Employment</span> <span class="active-status" style="background-color: lightgreen;border-radius: 15px;">Active</span> <span class="last-updated">Last updated: May 17, 2025</span></p>
+                    <h3 class="scheme-title">Rural Employment Guarantee Program</h3>
+                    <p class="scheme-description">Ensures livelihood security by providing at least 100 days of wages employment in rural areas.</p>
+                    <p class="eligibility">Eligibility: Adult members of rural households willin...</p>
+                    <a href="#" class="view-details">View details ></a>
+                </div>
+            </div>
+        
+        </div>
+
+    </div>
+    <div class="pagination-container">
+  <div class="pagination-item active">1</div>
+  <div class="pagination-item">2</div>
+  <div class="pagination-item">3</div>
+  <div class="pagination-item">4</div>
+  <div class="pagination-item ellipsis">..</div>
+  <div class="pagination-item  active">10</div>
+</div>
+     <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col about-us">
+                <a href="index.html" style="text-decoration: none;">
+                <div class="footer-logo">
+                    <i class="fas fa-building"></i>
+                    <h3>Gov Schemes Portal</h3>
+                </div>
+                <p style="color: white;">Your one-stop platform for government welfare schemes and subsidies.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+</a>
+<a href="index.html" style="text-decoration: none;">
+            <div class="footer-col">
+                  
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">All Schemes</a></li>
+                    <li><a href="#">Eligibility Checker</a></li>
+                    <li><a href="#">Application Status</a></li>
+                    <li><a href="#">News & Updates</a></li>
+                </ul>
+            </div>
+</a>
+<a href="index.html" style="text-decoration: none;">
+
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Help & FAQs</a></li>
+                    <li><a href="#">Document Guidelines</a></li>
+                    <li><a href="#">Application Process</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+</a>
+<a href="contact.html" style="text-decoration: none;">
+
+            <div class="footer-col contact-info">
+                <h4>Contact Us</h4>
+                <p style="color: white;"><i class="fas fa-map-marker-alt"></i> 123 Government Avenue, Capital City</p>
+                <p style="color: white;"><i class="fas fa-phone-alt"></i> 1800-123-4567</p>
+                <p style="color: white;"><i class="fas fa-envelope"></i> help@govschemes.gov</p>
+                <p style="color: white;"><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</p>
+            </div>
+        </div>
+    </a>
+        <div class="footer-bottom">
+            <p style="color: white;">&copy; 2025 Government Schemes Portal. All rights reserved.</p>
+            <p style="color: white;">This is an official government website. All information provided is subject to verification.</p>
+            <div class="legal-links">
+                <a href="#">Accessibility</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

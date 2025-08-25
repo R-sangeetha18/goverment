@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Creation</title>
+     <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+
+
+.container4 {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1000px;
+    margin-left: 15%;
+    margin-bottom: 80px;
+}
+
+.progress-steps span {
+    padding: 10px 15px;
+    
+    border-radius: 5px;
+    margin-right: 10px;
+    
+}
+.progress-steps{
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.progress-steps span.active {
+    background-color: darkblue;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+input, input[type="date"], input[type="tel"], input[type="email"], input[type="number"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+margin-left: 70%;
+width: 300px;
+}
+.grid-container {
+    display: grid;
+    /* Defines three equal-width columns */
+    grid-template-columns: repeat(2, 1fr); 
+    /* Defines two rows of equal height, adjusting to content if needed */
+    grid-template-rows: auto auto; 
+    gap: 20px; /* Space between grid items */
+}
+
+/* Optional: Style for individual form groups within the grid */
+.form-group {
+    padding: 10px;
+    /* You can add background-color, border, etc. here */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .grid-container {
+        /* On smaller screens, switch to two columns */
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-container {
+        /* On very small screens, stack columns into a single column */
+        grid-template-columns: 1fr; 
+    }
+}
+
+/* Ensure labels and inputs within form-group are styled for clarity */
+.form-group label {
+    display: block; /* Makes label take full width */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding and border are included in width */
+}
+
+.required-star {
+    color: red;
+    margin-left: 2px; 
+}
+
+</style>
+</head>
+<body>
+      <header class="top-bar">
+        <div class="container">
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="#">English <i class="icon-arrow-down"></i></a></li>
+                    <li><a href="#"><i class="icon-accessibility"></i> Accessibility</a></li>
+                    <li><a href="contact.html"><i class="icon-contact"></i> Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-header">
+        <div class="container">
+            <div class="logo-section">
+                <i class="icon-gov-schemes"></i>
+                <div class="portal-info">
+                    <span class="portal-name">Gov Schemes Portal</span>
+                    <span class="ministry">Ministry of Citizen Welfare</span>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="scheme.html">Schemes</a></li>
+                    <li><a href="register.html"class="active">Register Application</a></li>
+                </ul>
+            </nav>
+            <div class="utility-icons">
+                <i class="icon-search"></i>
+                <i class="icon-bell"></i>
+                <span class="badge">3</span>
+               <a href="#" style="margin-left: 20px;">📆</a>
+                <img src="images/profile.png" style="margin-left: 35px;">
+            </div>
+        </div>
+    </div>
+     <div class="content-section" style="text-align: start;color: #007bff;">
+        <h1>Registration Form</h1>
+        
+    </div>
+    <div class="container4">
+        <header class="form-header">
+            <div class="banner" style="background-color: #007bff;height: 100px;width:100%;">
+            <h1 style="font-size: 20px;">Create an account to apply for government schemes and subsidies</h1>
+            </div>
+            <div class="progress-steps">
+                <span class="active">1 Personal Details</span>
+                <span>2 Identity Verification</span>
+                <span>3 Confirmation</span>
+            </div>
+        </header>
+       <div class="grid-container">
+    <div class="form-group">
+        <label for="fullName">Full Name <span class="required-star">*</span></label>
+        <input type="text" id="fullName" placeholder="Enter your full name" required>
+    </div>
+    <div class="form-group">
+        <label for="dob">Date of Birth <span class="required-star">*</span></label>
+        <input type="date" id="dob" placeholder="mm/dd/yyyy" required>
+    </div>
+    <div class="form-group">
+        <label for="gender">Gender <span class="required-star">*</span></label>
+        <select id="gender" required>
+            <option value="">Select your gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="mobile">Mobile Number <span class="required-star">*</span></label>
+        <input type="tel" id="mobile" placeholder="Enter 10-digit mobile number" required>
+    </div>
+    <div class="form-group">
+        <label for="email">Email Address <span class="required-star">*</span></label>
+        <input type="email" id="email" placeholder="Enter your email address" required>
+    </div>
+    <div class="form-group">
+        <label for="category">Category <span class="required-star">*</span></label>
+        <select id="category" required>
+            <option value="">Select your category</option>
+            <!-- Add more options as needed -->
+        </select>
+    </div>
+   
+    <!-- Add more form-groups for Address, State, PIN Code in similar fashion if needed in 3rd row -->
+</div>
+ <div class="form-group">
+    <label for="address">Address <span class="required-star">*</span></label>
+    <textarea id="address" placeholder="Enter your complete address" rows="4" required></textarea>
+</div>
+<div class="grid-container">
+   <div class="form-group">
+        <label for="category">State<span class="required-star">*</span></label>
+        <select id="category" required>
+            <option value="">Select your state</option>
+            <!-- Add more options as needed -->
+        </select>
+    </div> 
+     <div class="form-group">
+        <label for="mobile">PIN Code <span class="required-star">*</span></label>
+        <input type="tel" id="mobile" placeholder="Enter 6-digit PIN code" required>
+    </div>
+</div>
+            <button type="submit" id="nextButton">Next: Identity Verification</button>
+       
+    </div>
+     <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col about-us">
+<a href="index.html" style="text-decoration: none;">
+
+                <div class="footer-logo">
+                    <i class="fas fa-building"></i>
+                    <h3>Gov Schemes Portal</h3>
+                </div>
+                <p style="color: white;">Your one-stop platform for government welfare schemes and subsidies.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </a>
+<a href="index.html" style="text-decoration: none;">
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">All Schemes</a></li>
+                    <li><a href="#">Eligibility Checker</a></li>
+                    <li><a href="#">Application Status</a></li>
+                    <li><a href="#">News & Updates</a></li>
+                </ul>
+            </div>
+</a>
+<a href="index.html" style="text-decoration: none;">
+
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Help & FAQs</a></li>
+                    <li><a href="#">Document Guidelines</a></li>
+                    <li><a href="#">Application Process</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+</a>
+<a href="contact.html" style="text-decoration: none;">
+
+            <div class="footer-col contact-info">
+                <h4>Contact Us</h4>
+                <p style="color: white;"><i class="fas fa-map-marker-alt"></i> 123 Government Avenue, Capital City</p>
+                <p style="color: white;"><i class="fas fa-phone-alt"></i> 1800-123-4567</p>
+                <p style="color: white;"><i class="fas fa-envelope"></i> help@govschemes.gov</p>
+                <p style="color: white;"><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</p>
+            </div>
+        </div>
+    </a>
+        <div class="footer-bottom">
+            <p style="color: white;">&copy; 2025 Government Schemes Portal. All rights reserved.</p>
+            <p style="color: white;">This is an official government website. All information provided is subject to verification.</p>
+            <div class="legal-links">
+                <a href="#">Accessibility</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('personalDetailsForm');
+    const nextButton = document.getElementById('nextButton');
+
+    nextButton.addEventListener('click', function(event) {
+        event.preventDefault(); // Prevent default form submission
+
+        // Basic validation example
+        const fullName = document.getElementById('fullName').value;
+        if (fullName.trim() === '') {
+            alert('Full Name is required!');
+            return;
+        }
+
+        // Add more validation logic here for other fields
+
+        // If validation passes, proceed to next step or submit
+        alert('Validation successful! Proceeding to Identity Verification.');
+        // In a real application, you'd navigate to the next page or section
+        // window.location.href = 'identity-verification.html';
+    });
+});
+
+    </script>
+</body>
+</html>
